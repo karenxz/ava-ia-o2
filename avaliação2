@@ -1,0 +1,25 @@
+import java.util.Scanner;
+
+public class CalculoSalario {
+    public static void main(String[] args) {
+        Scanner input = new Scanner(System.in);
+
+        // Entrada de dados
+        System.out.print("Digite o salário-base do funcionário: R$ ");
+        double salarioBase = input.nextDouble();
+
+        System.out.print("Digite o percentual de aumento (%): ");
+        double percentual = input.nextDouble();
+
+        // Cálculo do aumento
+        double aumento = salarioBase * (percentual / 100);
+
+        // Cálculo do salário final
+        double salarioFinal = salarioBase + aumento;
+
+        // Saída de dados
+        System.out.printf("O salário final com reajuste é: R$ %.2f%n", salarioFinal);
+
+        input.close();
+    }
+}
